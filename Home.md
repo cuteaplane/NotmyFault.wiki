@@ -55,7 +55,7 @@ function fairness() {
 > 克苏鲁纹章  
 
 $$ \oint_{classroom} \vec{hypocrisy} \cdot d\vec{A} = \frac{Q_{double}}{\epsilon_0} $$
-``````markdown
+
 ♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️♾️
 
 # 混沌教义[版本 6.66]
